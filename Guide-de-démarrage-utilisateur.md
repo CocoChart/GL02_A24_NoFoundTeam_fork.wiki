@@ -14,9 +14,9 @@ Un exemple de dossier data est disponible en téléchargement [ici](https://driv
 
 Ensuite, le programme va analyser les données pour vous générer un rapport avec les potentiels conflits d'emplois du temps.
 
-Une fois cette étape passée, vous serez dans le menu principal.
+Le programme affiche ensuite le menu principal.
 ## Fonctionnalités
-Une fois dans le menu principal, vous avez accès à differentes fonctionnalitées :
+Depuis le menu principal, vous avez accès à différentes fonctionnalités :
 1. Afficher les créneaux disponibles d'une salle donnée
 2. Afficher si une salle est occupée à un créneau donné
 3. Afficher les salles et créneaux horaires d'un cours donné
@@ -27,6 +27,7 @@ Une fois dans le menu principal, vous avez accès à differentes fonctionnalité
 8. Afficher la capacité maximale d'une salle donnée
 9. Afficher le rapport de conflits
 
-Une fois la fonctionnalité indiqué, il vous sera demandé les potentielles informations supplémentaires avant de vous indiquer les résultats de votre requête.
+Une fois votre choix effectué, l'application vous demandera les potentielles informations supplémentaires avant d'indiquer les résultats de votre requête.
+
 ## Démonstration 
 Une vidéo de démonstration de l'utilisation du programme est disponible [ici](https://drive.google.com/file/d/1Wbp_kOUl3d-fjzd4SITAmiQv6SQKoJNh/view?usp=sharing).

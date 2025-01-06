@@ -5,7 +5,7 @@ Télécharger l'application [nodeJS](https://nodejs.org/en/download/).
 Il est possible d'utiliser l'application soit en clonant le dépôt Github, soit en la téléchargeant.
 L'application fonctionne en ligne de commande, il faut se placer dans le dossier de l'application, et exécuter la commande `npm install` afin d'installer les dépendances nécessaires au bon fonctionnement.
 
-# Utilisation du programme 
+# III - Utilisation du programme 
 ```bash
 node main.js
 ```

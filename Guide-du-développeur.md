@@ -3,7 +3,7 @@ L'application est développée en JavaScript et séparée en 2 fichiers principa
 
 ## parser.js
 Ce fichier permet de générer un objet représentant un cours à partir d'un fichier d'extension .cru
-Pour cela, il lit le fichier ligne par ligne en repérant las caractères spécifiques de la sémantique de données du fichier cru ,définie dans le [cahier des charges](https://drive.google.com/file/d/1L5uby8bw0sJ85M3nuYX020e3dtGXyWy8/view).
+Pour cela, il lit le fichier ligne par ligne en repérant las caractères spécifiques de la sémantique de données du fichier cru, définie dans le [cahier des charges](https://drive.google.com/file/d/1L5uby8bw0sJ85M3nuYX020e3dtGXyWy8/view).
 Il ajoute ensuite cet objet a une liste de cours qui est retournée une fois l’entièreté du fichier lue.
 
 ## main.js

@@ -17,16 +17,16 @@ Ensuite, le programme va analyser les données pour vous générer un rapport av
 Une fois cette étape passée, vous serez dans le menu principal.
 ## Fonctionnalités
 Une fois dans le menu principal, vous avez accès à differentes fonctionnalitées :
-1) Afficher les créneaux disponibles d'une salle donnée
-2) Afficher si une salle est occupée à un créneau donné
-3) Afficher les salles et créneaux horaires d'un cours donné
-4) Afficher les salles disponibles à un créneau et une capacité donnés
-5) Afficher les salles triées par capacité
-6) Visualiser le taux d'occupation des salles
-7) Générer un fichier iCalendar
-8) Afficher la capacité maximale d'une salle donnée
-9) Afficher le rapport de conflits
-0) Quitter le programme
+1. Afficher les créneaux disponibles d'une salle donnée
+2. Afficher si une salle est occupée à un créneau donné
+3. Afficher les salles et créneaux horaires d'un cours donné
+4. Afficher les salles disponibles à un créneau et une capacité donnés
+5. Afficher les salles triées par capacité
+6. Visualiser le taux d'occupation des salles
+7. Générer un fichier iCalendar
+8. Afficher la capacité maximale d'une salle donnée
+9. Afficher le rapport de conflits
+0. Quitter le programme
 
 Une fois la fonctionnalité indiqué, il vous sera demandé les potentielles informations supplémentaires avant de vous indiquer les résultats de votre requête.
 ## Démonstration 
